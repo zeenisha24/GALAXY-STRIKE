@@ -1,0 +1,6 @@
+{
+  "name": "GALAXY STRIKE",
+  "description": "A cinematic 3D space shooter browser game where you pilot a futuristic starfighter through deep-space nebulae against waves of alien spacecraft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
